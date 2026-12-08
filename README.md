@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://yecoyz.com"><img src="https://img.shields.io/badge/Store-yecoyz.com-111827?style=for-the-badge" alt="Store" /></a>
-  <a href="https://discord.com/invite/s2NSxrDnNY"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://www.youtube.com/@YecoyzResources"><img src="https://img.shields.io/badge/YouTube-Showcases-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://ko-fi.com/yecoyz"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
+  <a href="https://yecoyz.com"><img src="https://img.shields.io/badge/yecoyz.com-111827?style=for-the-badge" alt="Store" /></a>
+  <a href="https://discord.com/invite/s2NSxrDnNY"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.youtube.com/@YecoyzResources"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://ko-fi.com/yecoyz"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
 </p>
 
 ## 🔧 Languages & tools
